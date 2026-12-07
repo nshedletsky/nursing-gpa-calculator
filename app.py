@@ -34,7 +34,7 @@ def example():
             st.session_state[f"course_{i}_{suffix}"]=value
 
 if "row_ids" not in st.session_state: reset()
-st.info("Advising estimate only. Do not enter names, student IDs or other identifying information.")
+st.info("Advising estimate only.")
 a,b,c=st.columns([2,1,2])
 start=a.date_input("Anticipated program start",value=None,key="start",min_value=date(1900,1,1),max_value=date(2100,12,31))
 years=b.number_input("Recency limit (years)",min_value=1,max_value=50,value=10,step=1,key="years")
